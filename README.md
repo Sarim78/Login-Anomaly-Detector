@@ -71,4 +71,4 @@ This is a learning project. The sample data is fake, so no real user information
 
 ## License
 
-See the LICENSE file.
+This project is licensed under the terms in the [LICENSE](LICENSE) file.
