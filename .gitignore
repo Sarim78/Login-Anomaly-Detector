@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated data and models (data/sample is kept)
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

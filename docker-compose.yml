@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: lad-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-login_anomaly}
+      POSTGRES_USER: ${POSTGRES_USER:-lad_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_locally}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
